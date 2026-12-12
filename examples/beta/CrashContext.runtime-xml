@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+  <RuntimeProperties>
+    <CrashGUID>UECC-Windows-00000000000000000000000000000002_0000</CrashGUID>
+    <CrashType>GPUCrash</CrashType>
+    <PlatformName>Windows</PlatformName>
+    <ErrorMessage>DXGI_ERROR_DEVICE_REMOVED</ErrorMessage>
+    <PCallStackHash>00000000000000000000000000000000000000AB</PCallStackHash>
+  </RuntimeProperties>
+  <EngineData>
+    <RHI.RHIName>D3D12</RHI.RHIName>
+    <RHI.GPUVendor>AMD</RHI.GPUVendor>
+    <GPUCrash.D3DDeviceRemovedReason>-2005270522</GPUCrash.D3DDeviceRemovedReason>
+  </EngineData>
+</FGenericCrashContext>

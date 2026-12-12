@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.runtime-xml
+!examples/*/CrashContext.runtime-xml
+*.dmp
+*.log
+*.json
+reports/
+Saved/

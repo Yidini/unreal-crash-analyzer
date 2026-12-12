@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+  <RuntimeProperties>
+    <CrashGUID>UECC-Linux-00000000000000000000000000000004_0000</CrashGUID>
+    <CrashType>Ensure</CrashType>
+    <PlatformName>Linux</PlatformName>
+    <ErrorMessage>Ensure condition failed: SampleCount &gt; 0</ErrorMessage>
+    <CallStack>Sample!FExample::Tick() [sample.cpp:13]</CallStack>
+  </RuntimeProperties>
+  <EngineData>
+    <RHI.RHIName>Vulkan</RHI.RHIName>
+  </EngineData>
+</FGenericCrashContext>
